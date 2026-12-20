@@ -1,0 +1,12 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.urbapulse.app",
+      "sha256_cert_fingerprints": [
+        "17:89:4A:DC:7D:5A:CD:04:AA:A7:F7:E5:D3:B9:56:81:A8:E5:EB:5C:5D:C7:F2:0C:36:62:DF:C7:74:2C:21:2C"
+      ]
+    }
+  }
+]
